@@ -1,5 +1,5 @@
 # Gmail AI Assistant
-#### Video Demo: <URL https://youtu.be/pRgsa_hqWbg>
+#### Video Demo: URL https://youtu.be/pRgsa_hqWbg
 #### Description:
 
 Gmail AI Assistant is an autonomous background agent that reads my inbox, uses a large language model to work out what each email is about, and turns the important ones into Google Calendar events without me doing anything. I built it because my university inbox is flooded with placement offers, internship links, hackathon registrations, assignment notices and event invitations, and the deadlines buried inside them are easy to miss. Instead of a chat tool I have to remember to open, this is a program that wakes up every 15 minutes, finds new email, classifies it, extracts any deadline, checks any links, and drops a reminder into my calendar. A small Flask dashboard lets me see what the agent has done, but the real interface is Google Calendar itself.
